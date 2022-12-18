@@ -3,8 +3,8 @@
 |SL NO|FUNCTIONS FROM DESGINERS PERSPECTIVE|
 |-----|------------------------------------|
 |1|It should be portable|
-|2|Should accept user input|
-|3|Show indication|
+|2|It should accept the user input|
+|3|It should Show indication|
 |4|Indicate ON and OFF |
 |5|Check storage unit before processing further|
 |6|Dispensing quantities|
@@ -13,4 +13,5 @@
 |9|Provision to refill|
 |10|Notify when the stock is over|
 |11|Take input from user about the quantity|
-|12|It should be light weight for easy portability|
+|12|Notify when material is dispensed|
+|13|Stop dispensing process|
