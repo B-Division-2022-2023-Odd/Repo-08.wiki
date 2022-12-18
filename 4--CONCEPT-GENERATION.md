@@ -5,12 +5,12 @@
 |1|It should be portable|
 |2|Should accept user input|
 |3|Show indication|
-|4|Start and stop the model|
+|4|Indicate ON and OFF |
 |5|Check storage unit before processing further|
 |6|Dispensing quantities|
-|7|Dispense powder|
-|8|Store powder|
+|7|Dispense material|
+|8|Store material|
 |9|Provision to refill|
 |10|Notify when the stock is over|
-|11|Take user input about quantity|
+|11|Take input from user about the quantity|
 |12|It should be light weight for easy portability|
