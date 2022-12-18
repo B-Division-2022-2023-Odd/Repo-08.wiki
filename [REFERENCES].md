@@ -1,5 +1,3 @@
-#  [References]
-
 
 1. https://youtu.be/E3EIwus5Vdg
 2. https://youtu.be/ziUSpX2AdBg
