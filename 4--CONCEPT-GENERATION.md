@@ -16,3 +16,6 @@
 |12|Notify when material is dispensed|
 |13|Stop dispensing process|
 
+
+
+![FT](https://github.com/B-Division-2022-2023-Odd/Repo-08/blob/main/Function%20Tree.jpeg?raw=true)
