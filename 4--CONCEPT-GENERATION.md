@@ -18,4 +18,11 @@
 
 
 
+
+
+
+
+
+
+# 4.2 Establishing The Function Tree
 ![FT](https://github.com/B-Division-2022-2023-Odd/Repo-08/blob/main/Function%20Tree.jpeg?raw=true)
