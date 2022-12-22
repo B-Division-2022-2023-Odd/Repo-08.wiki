@@ -26,3 +26,9 @@
 
 # 4.2 ESTABLISHING THE FUNCTION TREE
 ![FT](https://github.com/B-Division-2022-2023-Odd/Repo-08/blob/main/Function%20Tree.jpeg?raw=true)
+
+
+
+
+# 4.3 CREATING A MORPHOLOGICAL CHART
+![MORPH](https://github.com/B-Division-2022-2023-Odd/Repo-08/blob/main/Screenshot%20(10).png?raw=true)
