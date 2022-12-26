@@ -1,7 +1,7 @@
-# 5.1 CREATING A PUGH CHART
+# 5.1 PUGH CHART
  ![image](https://user-images.githubusercontent.com/119530505/209341832-67865e8d-f88f-4a71-a635-334b7038aef9.png)
 
-# 5.2 selected design 
+# 5.2 Selected design 
 ![image](https://user-images.githubusercontent.com/119324572/209524133-79d445c8-bb8e-42cb-a0b7-d9f00ff42961.png)
 
 
